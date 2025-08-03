@@ -73,15 +73,15 @@ class MyHomePage extends StatelessWidget {
             ),
             SizedBox(height: 16),
             Text(
-              'ชื่อ :  ไชยพศ เผ่าฉนวน ',
+              'ชื่อ :  ณัฏฐณิชา ป้องป้อม ',
               style: TextStyle(fontSize: 20)
             ),
             Text(
-              'ภูมิลำเนา : พิจิตร',
+              'ภูมิลำเนา : พิษณุโลก',
               style: TextStyle(fontSize: 20)
             ),
             Text(
-              'งานอดิเรก : ดูหนัง ',
+              'งานอดิเรก : ดูซีรี่ส์',
               style: TextStyle(fontSize: 20)
             ),
             Text(
@@ -89,9 +89,9 @@ class MyHomePage extends StatelessWidget {
               style: TextStyle(fontSize: 22,fontWeight :FontWeight.bold),
             ),
             SizedBox(height: 8),
-            Text('ประถมศึกษา :  บ้านเขาพระ ปี2560'),
-            Text('มัธยมต้น :  เขาทรายทับคล้อพิทยา ปี2563'),
-            Text('มัธยมปลาย : เขาทรายทับคล้อพิทยา ปี2566')
+            Text('ประถมศึกษา :  โรงเรียนอนุบาลโรจนวิทย์ ปี 2567'),
+            Text('มัธยมต้น :  โรงเรียนเซนต์นิโกลาส ปี 2560'),
+            Text('มัธยมปลาย : วิทยาเลยอาชีวศึกษาพิษณุโลก ปี 2564')
 
           ],
         ),
